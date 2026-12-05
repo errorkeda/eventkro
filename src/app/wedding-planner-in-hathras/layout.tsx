@@ -30,47 +30,47 @@ const faqSchema = {
       name: 'How does wedding planning pricing work with Eventkro in Hathras?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eventkro operates on a requirement-based quotation model rather than offering fixed packages. Because each celebration varies in ceremonial scope, chosen venue setup, guest gathering size, decor preferences, and catering needs, pricing is estimated following a detailed consultation. A custom quote is shared based on your specific event requirements and preferences.'
+        text: 'Wedding planning in Hathras is quoted by requirement rather than by a preset package. The final estimate depends on the date, venue layout, number of functions, expected guest count, decor scope, sound and lighting needs, and catering arrangements. Eventkro first discusses these details and then shares an itemized custom quotation for approval.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Which wedding and pre-wedding functions can you coordinate in Hathras?',
+      name: 'Which parts of a wedding can families ask Eventkro to coordinate?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Coordination support can cover the complete ceremonial schedule based on your needs. This can include Roka and engagement setups, Haldi and Mehendi decor, Sangeet staging and lighting, baraat reception arrangements, mandap decor for wedding rituals, and evening reception setups, depending on venue facilities and vendor availability.'
+        text: 'Families can request coordination for Roka or engagement gatherings, Tel-Ban and Haldi functions, Mehendi seating, Sangeet staging, baraat movement, mandap setup, dining areas, and reception arrangements. The scope is confirmed according to the venue, available vendors, and the dates selected in Hathras City or nearby tehsils.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Can you coordinate decorations and services at our chosen marriage lawn, banquet, or home in Hathras?',
+      name: 'Can setup planning be arranged at a family-owned venue outside Hathras City?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Coordination can be organized at your selected venue. Whether you have booked an open-air marriage lawn along local highways, a banquet hall in town, or plan to host celebrations at a private family home or property in Hathras, Sasni, Sadabad, or Sikandra Rao, setups and vendor arrangements can be planned around the venue layout.'
+        text: 'Yes, subject to confirmation of the location and logistics. Eventkro can review a lawn, banquet hall, community hall, farmhouse, or private residence and plan the layout around usable access points, power supply, weather protection, stage dimensions, and guest movement. Coverage details can be confirmed for Sasni, Sadabad, Sikandra Rao, and surrounding parts of Hathras district.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Do you provide wedding coordination across Sasni, Sadabad, and Sikandra Rao?',
+      name: 'What should we know before confirming catering for a wedding in Hathras?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. In addition to Hathras city, service coverage can extend to confirmed nearby tehsils including Sasni, Sadabad, and Sikandra Rao, subject to vendor availability and logistical planning for your selected dates.'
+        text: 'Menu selection, service format, serving staff, equipment, and the number of counters should be finalized against the guest count and venue conditions. Vegetarian, North Indian, and live-counter formats can be discussed, but the exact menu and availability are confirmed with the assigned catering team before the booking is finalized.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Can families book individual wedding services such as only mandap decor or catering coordination?',
+      name: 'Is it possible to book only mandap decor or sound setup?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. While comprehensive ceremony coordination is available, individual service requirements can also be arranged. Families can request specific support such as mandap styling, stage lighting and sound coordination, pre-wedding ceremony decor, or catering management based on event needs.'
+        text: 'Yes. The engagement is not limited to complete multi-day weddings. Families may request a single mandap setup, stage decor, lighting plan, microphone arrangement, meal coordination, or another defined service. Eventkro will clarify what is included in the scope and whether suitable vendors and equipment are available for the chosen date.'
       }
     },
     {
       '@type': 'Question',
-      name: 'How early should we start discussing wedding requirements with Eventkro?',
+      name: 'When should a Hathras wedding be discussed with the planning team?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Discussing requirements 2 to 4 months in advance is recommended, particularly for dates during peak wedding seasons. Early discussion allows adequate time for venue layout review, concept discussions, vendor scheduling, and finalized quote confirmation.'
+        text: 'Providing the tentative date and venue as early as possible leaves more time to compare layouts, prepare options, coordinate vendor availability, and confirm setup schedules. An earlier discussion is especially useful for important wedding-season dates, outdoor lawn functions, or celebrations spread across multiple locations in Hathras, Sasni, Sadabad, or Sikandra Rao.'
       }
     }
   ]

@@ -8,27 +8,27 @@ import HathrasWeddingFaqAccordion, { FaqItem } from './HathrasWeddingFaqAccordio
 const faqItems: FaqItem[] = [
   {
     question: 'How does wedding planning pricing work with Eventkro in Hathras?',
-    answer: 'Eventkro operates on a requirement-based quotation model rather than offering fixed packages. Because each celebration varies in ceremonial scope, chosen venue setup, guest gathering size, decor preferences, and catering needs, pricing is estimated following a detailed consultation. A custom quote is shared based on your specific event requirements and preferences.'
+    answer: 'Wedding planning in Hathras is quoted by requirement rather than by a preset package. The final estimate depends on the date, venue layout, number of functions, expected guest count, decor scope, sound and lighting needs, and catering arrangements. Eventkro first discusses these details and then shares an itemized custom quotation for approval.'
   },
   {
-    question: 'Which wedding and pre-wedding functions can you coordinate in Hathras?',
-    answer: 'Coordination support can cover the complete ceremonial schedule based on your needs. This can include Roka and engagement setups, Haldi and Mehendi decor, Sangeet staging and lighting, baraat reception arrangements, mandap decor for wedding rituals, and evening reception setups, depending on venue facilities and vendor availability.'
+    question: 'Which parts of a wedding can families ask Eventkro to coordinate?',
+    answer: 'Families can request coordination for Roka or engagement gatherings, Tel-Ban and Haldi functions, Mehendi seating, Sangeet staging, baraat movement, mandap setup, dining areas, and reception arrangements. The scope is confirmed according to the venue, available vendors, and the dates selected in Hathras City or nearby tehsils.'
   },
   {
-    question: 'Can you coordinate decorations and services at our chosen marriage lawn, banquet, or home in Hathras?',
-    answer: 'Yes. Coordination can be organized at your selected venue. Whether you have booked an open-air marriage lawn along local highways, a banquet hall in town, or plan to host celebrations at a private family home or property in Hathras, Sasni, Sadabad, or Sikandra Rao, setups and vendor arrangements can be planned around the venue layout.'
+    question: 'Can setup planning be arranged at a family-owned venue outside Hathras City?',
+    answer: 'Yes, subject to confirmation of the location and logistics. Eventkro can review a lawn, banquet hall, community hall, farmhouse, or private residence and plan the layout around usable access points, power supply, weather protection, stage dimensions, and guest movement. Coverage details can be confirmed for Sasni, Sadabad, Sikandra Rao, and surrounding parts of Hathras district.'
   },
   {
-    question: 'Do you provide wedding coordination across Sasni, Sadabad, and Sikandra Rao?',
-    answer: 'Yes. In addition to Hathras city, service coverage can extend to confirmed nearby tehsils including Sasni, Sadabad, and Sikandra Rao, subject to vendor availability and logistical planning for your selected dates.'
+    question: 'What should we know before confirming catering for a wedding in Hathras?',
+    answer: 'Menu selection, service format, serving staff, equipment, and the number of counters should be finalized against the guest count and venue conditions. Vegetarian, North Indian, and live-counter formats can be discussed, but the exact menu and availability are confirmed with the assigned catering team before the booking is finalized.'
   },
   {
-    question: 'Can families book individual wedding services such as only mandap decor or catering coordination?',
-    answer: 'Yes. While comprehensive ceremony coordination is available, individual service requirements can also be arranged. Families can request specific support such as mandap styling, stage lighting and sound coordination, pre-wedding ceremony decor, or catering management based on event needs.'
+    question: 'Is it possible to book only mandap decor or sound setup?',
+    answer: 'Yes. The engagement is not limited to complete multi-day weddings. Families may request a single mandap setup, stage decor, lighting plan, microphone arrangement, meal coordination, or another defined service. Eventkro will clarify what is included in the scope and whether suitable vendors and equipment are available for the chosen date.'
   },
   {
-    question: 'How early should we start discussing wedding requirements with Eventkro?',
-    answer: 'Discussing requirements 2 to 4 months in advance is recommended, particularly for dates during peak wedding seasons. Early discussion allows adequate time for venue layout review, concept discussions, vendor scheduling, and finalized quote confirmation.'
+    question: 'When should a Hathras wedding be discussed with the planning team?',
+    answer: 'Providing the tentative date and venue as early as possible leaves more time to compare layouts, prepare options, coordinate vendor availability, and confirm setup schedules. An earlier discussion is especially useful for important wedding-season dates, outdoor lawn functions, or celebrations spread across multiple locations in Hathras, Sasni, Sadabad, or Sikandra Rao.'
   }
 ];
 
@@ -91,10 +91,10 @@ export default function HathrasWeddingPlannerPage() {
               {/* Requirement-Based Wedding Coordination (Introduction) */}
               <div id="intro" className="prose max-w-none text-gray-700">
                 <p className="text-lg leading-relaxed mb-4 font-medium text-gray-800">
-                  Planning a wedding in Hathras is a momentous family occasion that unites relatives and loved ones for multi-day festivities. At Eventkro, we believe every wedding should reflect your family’s traditions, chosen aesthetic, and individual preferences. Rather than promoting rigid packages or predefined bundles, we coordinate wedding requirements on a customized basis—consulting directly with you to understand your celebration scale and preparing a tailored quote aligned with your planned budget.
+                  Wedding planning in Hathras often means coordinating several moving parts: family rituals, guest arrival, vendor setup, dining, and a ceremony schedule that can change as relatives assemble. Eventkro starts from the practical details of your chosen date and venue, then helps organize the requirements that matter to your family instead of applying one standard wedding package.
                 </p>
                 <p className="leading-relaxed mb-6">
-                  From pre-wedding ceremonies like Roka, Haldi, and Mehendi to evening Sangeet programs, sacred mandap rituals, and dinner receptions, wedding logistics require thoughtful planning. Eventkro assists families by coordinating decorators, sound and lighting teams, catering setups, and ceremony timelines so you can focus on welcoming your guests and enjoying each ritual.
+                  The same planning approach can be used for a single mandap and dining setup or for a sequence of Roka, Tel-Ban, Haldi, Mehendi, Sangeet, wedding, and reception functions. We discuss your space, preferred ceremony flow, decor requirements, and available vendors, with separate arrangements possible for Hathras City, Sasni, Sadabad, and Sikandra Rao.
                 </p>
                 <div className="mb-8">
                   <Link
@@ -109,26 +109,26 @@ export default function HathrasWeddingPlannerPage() {
               {/* Ceremony & Setup Coordination (About Section) */}
               <div id="about" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Customized Wedding Planning &amp; Coordination in Hathras
+                  A Site-First Wedding Planning Approach for Hathras
                 </h2>
                 <p className="leading-relaxed mb-4">
-                  Hathras holds a cherished position in western Uttar Pradesh, known for its warm hospitality, cultural depth, and close family ties. Weddings here are vibrant social occasions that bring together multiple generations. Whether you are hosting an expansive gathering on an open marriage lawn, an indoor ceremony in a banquet hall, or intimate family rituals at an ancestral residence, coordination can be tailored around your venue choice.
+                  Before decor concepts or vendor schedules are confirmed, the venue needs to be understood clearly. Eventkro reviews the usable area for entrances, stage placement, mandap clearance, dining tables, parking movement, power access, and waiting areas. This makes it easier to plan an outdoor lawn differently from a banquet hall or a private residence.
                 </p>
                 <p className="leading-relaxed mb-4">
-                  Our planning approach emphasizes clear communication, structured schedules, and attentive coordination. We work with independent local service providers and setup teams—helping coordinate floral styling schedules, audio checks for rituals and music, dining setup flow, and operational details so your celebration proceeds smoothly.
+                  Coordination is then organized around the confirmed functions. Decor teams receive the layout and setup window, sound requirements are matched to the ceremony and performance areas, catering counters are placed around guest movement, and each next function is recorded against the approved schedule.
                 </p>
                 <p className="leading-relaxed">
-                  Coordination scopes are adaptable. Families may choose comprehensive multi-day management or request assistance for specific celebration milestones. You can explore broader regional event options on our <Link href="/services" className="text-[#ff5722] hover:underline font-semibold">services directory</Link>.
+                  Coverage and execution depend on the specific location and date. A family hall in Hathras City may need a compact indoor layout, while a lawn in Sadabad or a farmhouse near Sikandra Rao may require generators, temporary weather coverage, or longer setup time. Our <Link href="/services" className="text-[#ff5722] hover:underline font-semibold">services directory</Link> shows the broader options available for planning and coordination.
                 </p>
               </div>
 
               {/* Core Wedding Planning Capabilities */}
               <div id="capabilities" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Core Wedding Management &amp; Setup Options
+                  Planning the Wedding Around Your Actual Schedule
                 </h2>
                 <p className="leading-relaxed mb-6">
-                  Organizing a wedding involves multiple operational elements that must run in harmony. Eventkro offers coordination across key aspects of your wedding, tailored to venue specifications and vendor availability:
+                  A successful wedding schedule is easier to manage when the family’s functions and the venue limitations are considered together. Eventkro prepares the coordination scope around the dates, hours of setup, guest count, and services confirmed for your celebration:
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose mb-8">
                   <div className="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -137,7 +137,7 @@ export default function HathrasWeddingPlannerPage() {
                       <h3 className="text-xl font-bold text-gray-900">Custom Mandap &amp; Stage Decor</h3>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Customized mandap structures, floral arches, fabric drapery, LED backdrop paneling, and elevated stage seating concepts planned to match your venue dimensions.
+                      Mandap columns, floral panels, draping, entrance frames, and ritual seating planned to match the available floor area and the clearances needed for the pandit, family members, and photography movement.
                     </p>
                   </div>
                   <div className="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -146,7 +146,7 @@ export default function HathrasWeddingPlannerPage() {
                       <h3 className="text-xl font-bold text-gray-900">Ceremony &amp; Setup Schedules</h3>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Structured coordination for ritual timings, vendor arrival checkpoints, baraat reception transitions, and dining session coordination to help avoid unnecessary delays.
+                      Arrival windows, setup checks, ritual changes, baraat or welcome movements, and dining service recorded as a day-wise list so families know what is scheduled and when each team is expected.
                     </p>
                   </div>
                   <div className="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -155,7 +155,7 @@ export default function HathrasWeddingPlannerPage() {
                       <h3 className="text-xl font-bold text-gray-900">Catering &amp; Dining Coordination</h3>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Menu planning assistance and catering coordination based on family preferences, including North Indian cuisine, pure vegetarian dining, live chaat stalls, and dessert arrangements.
+                      Menu and counter discussions, food-service flow, dessert placement, staff needs, and refill timing coordinated according to guest count and catering-team availability.
                     </p>
                   </div>
                   <div className="p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300">
@@ -164,7 +164,7 @@ export default function HathrasWeddingPlannerPage() {
                       <h3 className="text-xl font-bold text-gray-900">Sound &amp; Lighting Coordination</h3>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Microphone and acoustic setups for Vedic chants and mantras, balanced sound equipment for Sangeet dance performances, and ambient lawn illumination based on power availability.
+                      Microphones for ceremonies and announcements, speaker placement for Sangeet or family performances, and focused or ambient lighting chosen for the actual room or outdoor area.
                     </p>
                   </div>
                 </div>
@@ -173,7 +173,7 @@ export default function HathrasWeddingPlannerPage() {
               {/* Haldi, Mehendi & Sangeet Setup Options */}
               <div id="pre-wedding" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Pre-Wedding Celebrations: Haldi, Mehendi &amp; Sangeet Setups
+                  Planning Individual Pre-Wedding Functions in Hathras
                 </h2>
                 <div className="h-64 sm:h-72 relative rounded-xl overflow-hidden mb-6 shadow-sm not-prose">
                   <Image
@@ -185,31 +185,31 @@ export default function HathrasWeddingPlannerPage() {
                   />
                 </div>
                 <p className="leading-relaxed mb-4">
-                  Pre-wedding rituals set the joyous tone for the days ahead. Eventkro coordinates festive setups customized for family homes, courtyard spaces, or lawn venues:
+                  Pre-wedding functions have different space and coordination needs. A Tel-Ban or Haldi gathering may require protection for floors and seating, Mehendi needs clear work areas for artists and guests, and Sangeet usually needs a performance zone, sound access, and controlled lighting. These details can be planned separately for a courtyard, banquet hall, or lawn in Hathras City or nearby areas:
                 </p>
                 <div className="space-y-4 not-prose mb-6">
                   <div className="p-5 bg-orange-50/60 rounded-xl border border-orange-100">
                     <h3 className="text-lg font-bold text-gray-900 mb-1">Roka &amp; Sagai Gatherings</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Elegant backdrop panels, floral styling options, personalized name boards, and comfortable seating layouts suited for formal ring ceremonies and family blessings.
+                      Compact backdrop, ring-exchange area, seating plan, welcome signage, and simple refreshments arranged according to the number of family members attending.
                     </p>
                   </div>
                   <div className="p-5 bg-orange-50/60 rounded-xl border border-orange-100">
                     <h3 className="text-lg font-bold text-gray-900 mb-1">Haldi &amp; Tel-Ban Celebrations</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Vibrant yellow and orange marigold decor themes, traditional decorative wooden swings (jhulas), brass urlis with flower petals, and festive seating for close relatives.
+                      Color-forward seating, protected ceremony zones, flower accents, and easy access to water or cleaning arrangements. The setup is adjusted for the family’s preferred format and the function location.
                     </p>
                   </div>
                   <div className="p-5 bg-orange-50/60 rounded-xl border border-orange-100">
                     <h3 className="text-lg font-bold text-gray-900 mb-1">Mehendi Functions</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Boho-chic or traditional colorful canopy drapes, low-height bolster seating for mehendi artists and guests, themed photo corners, and pleasant background music setups.
+                      Artist seating, guest tables or floor cushions, shade or canopy placement, water access, and a compact photo corner planned without blocking the working area.
                     </p>
                   </div>
                   <div className="p-5 bg-orange-50/60 rounded-xl border border-orange-100">
                     <h3 className="text-lg font-bold text-gray-900 mb-1">Sangeet &amp; Musical Evenings</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Stage platform setups, dynamic dance lighting, quality audio mixing for family dance performances, and optional Braj-inspired folk music arrangements upon request.
+                      Performer and audience positions, microphone and mixer placement, cable routes, stage clearance, and lighting effects reviewed together with the venue power and layout.
                     </p>
                   </div>
                 </div>
@@ -221,7 +221,7 @@ export default function HathrasWeddingPlannerPage() {
               {/* Mandap & Wedding Stage Decoration Options */}
               <div id="mandap-decor" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Mandap &amp; Wedding Stage Decoration Options
+                  Mandap and Ritual Space Planning
                 </h2>
                 <div className="h-64 sm:h-72 relative rounded-xl overflow-hidden mb-6 shadow-sm not-prose">
                   <Image
@@ -233,23 +233,23 @@ export default function HathrasWeddingPlannerPage() {
                   />
                 </div>
                 <p className="leading-relaxed mb-4">
-                  The mandap is the spiritual center of Hindu wedding rituals, where the sacred pheras take place in the presence of family elders. We coordinate bespoke mandap styles that harmonize with your venue surroundings:
+                  The mandap and ceremonial seating should be measured as part of the venue layout, not added after other setup work is complete. The team coordinates each element around ceremony movement, guest visibility, the planned ritual equipment, and the available floor or ground area:
                 </p>
                 <ul className="space-y-2 mb-4">
-                  <li><strong>Floral Styling:</strong> Floral styling options including marigolds, roses, jasmines, tuberoses, and carnations that can be arranged into pillars, overhead canopies, and backdrop arches based on seasonal availability.</li>
-                  <li><strong>Mandap Frameworks:</strong> Traditional four-pillar wooden chhatris, dome-style pavilions, open geometric metal frames, or floral canopy concepts tailored to venue clearances.</li>
-                  <li><strong>Illumination &amp; Ritual Layout:</strong> Focused spotlights for the havan area, warm ambient perimeter lighting, orderly seating for family and the pandit, and clean ritual staging.</li>
-                  <li><strong>Aisle &amp; Entrance Elements:</strong> Decorative welcome gates, floral entryway runners, pathway lanterns, and personalized signage welcoming wedding guests.</li>
+                  <li><strong>Mandap Dimensions:</strong> Four-pillar frames, open structures, or floral overheads are selected according to ceiling height, ground condition, wind exposure, and the number of people required around the ritual area.</li>
+                  <li><strong>Ritual and Family Seating:</strong> The havan position, pandit’s table or mat, bride and groom seating, family chairs, and photography line are marked before decor panels are fixed.</li>
+                  <li><strong>Decor and Floral Application:</strong> Marigolds, roses, fabric, panels, or greenery are allocated to the areas agreed in the final concept, with placement and quantities checked for season and vendor availability.</li>
+                  <li><strong>Entry and Circulation:</strong> Welcome signs, aisle width, guest approach, and stage or mandap exits are kept clear where the venue layout allows, avoiding last-minute obstructions.</li>
                 </ul>
                 <p className="leading-relaxed">
-                  All decorative installations are coordinated with local decorators and technicians, with setup schedules planned in advance of ceremony start times.
+                  Mandap installation windows, load limits, power needs, and removal plans are confirmed before the setup date. These details are especially important for a home ceremony in Hathras City and for outdoor sites around Sasni or Sadabad.
                 </p>
               </div>
 
               {/* Catering & Guest Hospitality Coordination */}
               <div id="catering" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Catering Coordination &amp; Guest Hospitality Options
+                  Catering Coordination from Menu to Guest Flow
                 </h2>
                 <div className="h-64 sm:h-72 relative rounded-xl overflow-hidden mb-6 shadow-sm not-prose">
                   <Image
@@ -261,55 +261,55 @@ export default function HathrasWeddingPlannerPage() {
                   />
                 </div>
                 <p className="leading-relaxed mb-4">
-                  Food and hospitality form the heart of celebratory gatherings in Hathras. Eventkro provides catering coordination where dining concepts and service options can be discussed according to your requirements and vendor availability:
+                  Catering planning in Hathras starts with a practical count and service timeline, not only a menu list. Eventkro can coordinate menu discussions, counter placement, water and beverage points, dining aisles, serving staff, and handover of the food schedule to the assigned caterer:
                 </p>
                 <ul className="space-y-2 mb-4">
-                  <li><strong>Vegetarian Menu Options:</strong> North Indian menu selections, seasonal vegetable gravies, rice dishes, dals, and breads can be planned and coordinated with catering teams based on your preferences.</li>
-                  <li><strong>Traditional Sweet Options:</strong> Celebratory sweet options—such as warm gulab jamun, jalebi with rabri, or halwas—can be discussed upon request, subject to catering vendor availability.</li>
-                  <li><strong>Live Chaat Stall Options:</strong> Street-food stall options such as aloo tikki, golgappe, or papdi chaat can be coordinated for pre-wedding or wedding day dining depending on venue arrangements.</li>
-                  <li><strong>Buffet &amp; Service Arrangements:</strong> Buffet counter arrangements, beverage service stations, and dining flow options can be planned according to guest gathering size and venue layout.</li>
+                  <li><strong>Guest and Course Planning:</strong> Menu quantities and serving rounds are discussed against the confirmed guest count, arrival pattern, and dinner or lunch window.</li>
+                  <li><strong>Vegetarian and North Indian Options:</strong> Vegetarian selections, seasonal dishes, rice, dals, breads, and sweets can be considered according to family preferences and catering availability.</li>
+                  <li><strong>Live and Counter Setup:</strong> Chaat, dessert, beverage, or bread counters can be placed according to available power, hygiene space, smoke clearance, and crowd flow.</li>
+                  <li><strong>Dining Layout and Service Timing:</strong> Table flow, serving lanes, refill points, staff positions, and cleanup needs are reviewed with the venue plan for a smoother meal period.</li>
                 </ul>
                 <p className="leading-relaxed">
-                  All menu selections, dining formats, and service arrangements are optional and finalized after mutual discussion according to your event specifications.
+                  Exact dishes, service teams, kitchen logistics, and menu pricing are confirmed only after the venue and caterer details are agreed. Service scope may vary by location within Hathras district.
                 </p>
               </div>
 
               {/* Coordination at Customer's Chosen Venue */}
               <div id="venues" className="prose max-w-none text-gray-700">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-gray-100">
-                  Coordination at Your Chosen Wedding Venue in Hathras
+                  Coordinating Around the Venue You Have Booked
                 </h2>
                 <p className="leading-relaxed mb-4">
-                  Eventkro does not enforce predefined venue selections. Instead, our team coordinates setups directly at whichever location your family chooses to celebrate across Hathras district:
+                  The layout is the starting point for setup planning across Hathras district. Eventkro discusses the existing venue conditions with the family instead of assigning a preset venue format:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose mb-6">
                   <div className="p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <h4 className="font-bold text-gray-900 mb-1">Open Marriage Lawns &amp; Vatikas</h4>
+                    <h4 className="font-bold text-gray-900 mb-1">Open Lawns &amp; Outdoor Grounds</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Layout planning for outdoor grounds along major highway corridors, including stage positioning, lawn lighting, pandal weather protection, and generator routing.
+                      Review ground level, stage width, weather protection, generator placement, cable routing, lighting zones, and the route for guests and service vehicles.
                     </p>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <h4 className="font-bold text-gray-900 mb-1">Banquet Halls &amp; Community Bhawans</h4>
+                    <h4 className="font-bold text-gray-900 mb-1">Banquet Halls &amp; Community Buildings</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Indoor stage backdrops, space-efficient mandap dimensions respecting ceiling heights, acoustic sound balancing, and guest seating arrangements.
+                      Plan stage depth, mandap clearance, ceiling-height restrictions, microphone coverage, entry photographs, and seating without blocking emergency or service access.
                     </p>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <h4 className="font-bold text-gray-900 mb-1">Private Residences &amp; Havelis</h4>
+                    <h4 className="font-bold text-gray-900 mb-1">Private Homes &amp; Residences</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Home transformations for intimate Haldi, Mehendi, or wedding rituals—utilizing family courtyards, terraces, and gardens with tasteful decorative accents.
+                      Use courtyards, terraces, or existing rooms to position small ceremony areas, artist seating, dining, and guest access while protecting household movement.
                     </p>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <h4 className="font-bold text-gray-900 mb-1">Farmhouses &amp; Rural Properties</h4>
+                    <h4 className="font-bold text-gray-900 mb-1">Farmhouses &amp; District Properties</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      Rustic or grand wedding setups at private farm properties, coordinating temporary infrastructure, lighting cables, and dining zones tailored to the ground layout.
+                      Map temporary access, utility points, setup storage, dining and stage areas, and the distance between parking, ceremony spaces, and catering preparation zones.
                     </p>
                   </div>
                 </div>
                 <p className="leading-relaxed">
-                  Coordination teams review venue layouts and power access points prior to event dates to plan vendor staging and ensure smooth ceremony transitions.
+                  A layout review helps identify what can remain in place and what needs to change. The final setup plan is shared with participating teams only after the family, venue, and service scope are confirmed.
                 </p>
               </div>
 
